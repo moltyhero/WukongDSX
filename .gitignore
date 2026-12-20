@@ -1,0 +1,5 @@
+bridge/bin/
+bridge/obj/
+WukongDSX/WukongDSX.Bridge.exe
+WukongDSX/bridge.log
+WukongDSX/queue/.bridge.lock
